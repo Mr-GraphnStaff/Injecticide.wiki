@@ -42,3 +42,7 @@ For a disputed scan, provide the original artifact through an appropriate privat
 [Skill sandbox and limits](Skill-Sandbox) · [Architecture plans are separate](Architecture-Playground)
 
 Source: [API and session/report handling](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/webapp/api.py), [UI](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/webapp/static/app.js), [configuration loader](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/webapp/config_loader.py).
+
+## Plugin anatomy update — v0.19.4
+
+Plugin reports now include **Overview → Plugin anatomy**, with component roles, declared triggers, source paths and discovery states. The inventory also appears in detailed Markdown and JSON exports. Declared instructions and resolved custom hook/server configurations join the existing inspection. Read [Plugin anatomy](Plugin-Anatomy) for scope, limits and release verification. This update does not establish runtime execution.

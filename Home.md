@@ -6,7 +6,9 @@
 
 Bring evidence to AI security reviews: test model responses, inspect skill and plugin packages, map system architecture and follow attributed research updates.
 
-**Documentation baseline: v0.4.1, reviewed October 20, 2026.** [Source commit](https://github.com/Mr-GraphnStaff/Injecticide/commit/92494d086e26feb4a9d94feca17a3cf7a9b20542). These pages describe implemented behavior at that baseline; they do not promise complete risk coverage.
+**Current published application: v0.19.4 (November 27, 2026).** [Plugin anatomy](Plugin-Anatomy) documents the new component inventory, discovery states, source links and report exports. [Implementation](https://github.com/Mr-GraphnStaff/Injecticide/pull/115) · [Verified production deployment](https://dev.azure.com/DAF-TECH/Injecticide/_build/results?buildId=1219).
+
+**Historical documentation baseline for the older guides: v0.4.1, reviewed October 20, 2026.** [Source commit](https://github.com/Mr-GraphnStaff/Injecticide/commit/92494d086e26feb4a9d94feca17a3cf7a9b20542). These pages describe implemented behavior at that baseline; they do not promise complete risk coverage.
 
 [Open Injecticide](https://injecticide.daf-tech.com) · [Getting started](Getting-Started) · [Report a bug or feature idea](https://github.com/Mr-GraphnStaff/Injecticide/issues)
 
@@ -24,6 +26,8 @@ The architecture playground does **not** run its test plan or attach execution r
 
 ## Guides
 
+- [Plugin anatomy](Plugin-Anatomy): plugin parts, loading declarations, coverage limits and component-aware inspection in v0.19.4.
+
 - [Getting started](Getting-Started): first visit and local setup.
 - [Testing and scanning](Testing-and-Scanning): run an endpoint test or inspect a package; understand results.
 - [Architecture playground](Architecture-Playground): build maps, generate plans and export diagram prompts.
@@ -32,7 +36,7 @@ The architecture playground does **not** run its test plan or attach execution r
 - [Reference frameworks](Reference-Frameworks): keep the OWASP families and NIST governance distinct.
 - [Operations and contributing](Operations-and-Contributing): topology, release checks and keeping documentation current.
 
-## Current feedback period
+## Historical feedback period (October 2026)
 
 v0.4.1 is the observation baseline for the week starting October 20, 2026. Capture feedback in [GitHub Issues](https://github.com/Mr-GraphnStaff/Injecticide/issues), with a review planned around October 27.
 

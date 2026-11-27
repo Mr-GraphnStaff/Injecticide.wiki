@@ -34,3 +34,7 @@ Static findings, coverage, runtime-readiness evidence and governance recommendat
 Use the report's current fields rather than the old wiki's blanket **Benign / Suspicious / Dangerous / Unknown** classification promise. A scan is evidence for review, not certification or permission to execute a package.
 
 Source: [scanner app and limits](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/skill_sandbox/app.py), [context rules](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/skill_sandbox/contextual_rules.py), [scanner evidence](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/skill_sandbox/package_evidence.py), [Compose boundary](https://github.com/Mr-GraphnStaff/Injecticide/blob/92494d086e26feb4a9d94feca17a3cf7a9b20542/docker-compose.yml).
+
+## Plugin anatomy update — v0.19.4
+
+Plugin reports now include **Overview → Plugin anatomy**, with component roles, declared triggers, source paths and discovery states. The inventory also appears in detailed Markdown and JSON exports. Declared instructions and resolved custom hook/server configurations join the existing inspection. Read [Plugin anatomy](Plugin-Anatomy) for scope, limits and release verification. This update does not establish runtime execution.
